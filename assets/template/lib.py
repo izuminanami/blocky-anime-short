@@ -580,28 +580,3 @@ def mob(name, loc, rotz=0, seed=0, simple=True, band=False):
     return character(name, shirt=rnd.choice(MOB_SHIRTS), pants=(rnd.uniform(0.1, 0.3),) * 3,
                      hair=rnd.choice(MOB_HAIR), style=rnd.choice(STYLES), skin=rnd.choice(["light", "light", "mid", "tan"]),
                      extras=("wristband",) if band else (), loc=loc, rotz=rotz, simple=simple)
-
-# ====================================================================== cast
-def koto(loc=(0, 0, 0), rotz=0):
-    return character("koto", shirt=(0.95, 0.95, 0.95), pants=(0.12, 0.15, 0.3), hair=(0.03, 0.03, 0.04), style="bob",
-                     extras=("cardigan", "wristband"), loc=loc, rotz=rotz)
-
-def mother(loc=(0, 0, 0), rotz=0):
-    return character("mother", shirt=(0.62, 0.42, 0.48), pants=(0.3, 0.25, 0.25), hair=(0.25, 0.15, 0.08), style="bun",
-                     extras=("apron", "wristband"), loc=loc, rotz=rotz)
-
-def leo(loc=(0, 0, 0), rotz=0):
-    return character("leo", shirt=(1.0, 0.75, 0.15), pants=(0.95, 0.95, 0.95), hair=(0.95, 0.5, 0.1), style="spiky",
-                     extras=("goldhood", "sunglasses", "wristband"), loc=loc, rotz=rotz)
-
-def crony(loc=(0, 0, 0), rotz=0):
-    return character("crony", shirt=(0.45, 0.35, 0.6), pants=(0.15, 0.15, 0.2), hair=(0.15, 0.15, 0.17), style="cap",
-                     extras=("wristband",), loc=loc, rotz=rotz)
-
-def mayor(loc=(0, 0, 0), rotz=0):
-    return character("mayor", shirt=(0.93, 0.93, 0.9), pants=(0.9, 0.9, 0.88), hair=(0.25, 0.25, 0.27), style="slick",
-                     skin="mid", extras=("tie", "wristband"), loc=loc, rotz=rotz)
-
-def grocer(loc=(0, 0, 0), rotz=0):
-    return character("grocer", shirt=(0.3, 0.55, 0.3), pants=(0.25, 0.22, 0.2), hair=(0.9, 0.9, 0.9), style="cap",
-                     skin="tan", extras=("apron", "wristband"), loc=loc, rotz=rotz)

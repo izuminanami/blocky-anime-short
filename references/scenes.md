@@ -2,7 +2,7 @@
 
 `scenes.py` に、ショットIDと同じ名前の関数を1つずつ書く。先頭は `from stage import *`。これで `lib.py` と `stage.py` の部品、`DUR`（秒数）、`NF`（コマ数）、`F(秒)`（秒→コマ）が使える。`end` だけのショットは関数不要。
 
-作例：教室と生徒＝`assets/template/scenes.py`、30ショット分の芝居とカメラ＝`assets/example/scenes.py`（台本データは同じ場所の `shots.py`）。似た場面を探して写すのが早い。
+書き方の見本：作業フォルダに最初から入っている `scenes.py`（教室と生徒、4ショット分の芝居とカメラ）。新しい話では中身を書き換える。
 
 ## 座標
 
@@ -18,7 +18,6 @@ character(name, shirt=, pants=, hair=, style=, skin=, extras=(), loc=, rotz=, sc
 - style：boy bob pony spiky slick cap bun ／ skin：light mid tan yellow
 - extras：sunglasses apron tie cardigan goldhood wristband
 - `mob(name, loc, rotz, seed, simple, band)`＝通行人。遠くの大人数は `simple=True`（眉なし・軽い）
-- 作例の人物（そのまま使わず、新しい話では `character()` で作る）：`koto mother leo crony mayor grocer`（引数は loc, rotz）
 - 材質は名前で使い回される。色違いは別の名前にする（同じ名前だと最初の色になる）
 
 ## 芝居

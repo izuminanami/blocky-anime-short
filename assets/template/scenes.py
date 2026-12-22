@@ -1,4 +1,4 @@
-# 各ショットの3D（関数名＝ショットID）。部品は references/scenes.md、作例は example/scenes.py
+# 各ショットの3D（関数名＝ショットID）。部品は references/scenes.md
 from stage import *
 
 

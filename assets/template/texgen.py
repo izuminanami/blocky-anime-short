@@ -1,4 +1,4 @@
-# 3Dシーンで使う文字入り画像を作る → tex/   （作例は example/texgen.py）
+# 3Dシーンで使う文字入り画像を作る → tex/
 import os
 from fontset import W8, W6, MARU, load
 from PIL import Image, ImageDraw
